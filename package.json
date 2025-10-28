@@ -1,0 +1,10 @@
+{
+  "name": "com.domdom.ftp",
+  "displayName": "FTP",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "FTP",
+  "author": {
+    "name": "Dom Dom"
+  }
+}
